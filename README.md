@@ -73,7 +73,7 @@ This issue appears to have been resolved in Terraria 1.4.6 but remains present i
 
 The following video demonstrates the issue that this mod aims to address in a future release:
 
-**[Watch the Safe Area Issue Demonstration](./With_Safe_Area.mp4)**
+**[Watch the Safe Area Issue Demonstration](https://github.com/lei1737524550/Better-Mobile-Experience/releases/tag/video)**
 
 I previously implemented a solution through binary patching, which replaces the safe area with the full screen area. However, implementing the same feature through Bunny Loader's C# API has proven more difficult.
 
