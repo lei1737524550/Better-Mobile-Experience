@@ -1,123 +1,98 @@
+Better Mobile Experience
 
-# Better Mobile Experience
+"Terraria" (https://img.shields.io/badge/Terraria-1.4.5.8.6-green)
+"Bunny Loader" (https://img.shields.io/badge/Bunny%20Loader-0.5.15-blue)
+"Platform" (https://img.shields.io/badge/Platform-Android-brightgreen)
+"Version" (https://img.shields.io/github/v/release/lei1737524550/Better-Mobile-Experience)
 
-更好的移动端体验
-
-[English](#english) | [简体中文](#简体中文)
-
-![Terraria](https://img.shields.io/badge/Terraria-1.4.5.8.6-green)
-![Bunny Loader](https://img.shields.io/badge/Bunny%20Loader-0.5.15-blue)
-![Platform](https://img.shields.io/badge/Platform-Android-brightgreen)
-![Version](https://img.shields.io/github/v/release/lei1737524550/Better-Mobile-Experience)
-
-**[Download / 下载模组](https://github.com/lei1737524550/Better-Mobile-Experience/releases/latest)**
+"Download Latest Release" (https://github.com/lei1737524550/Better-Mobile-Experience/releases/latest)
 
 ---
 
-## English
-
-### Overview
+Overview
 
 Better Mobile Experience is a lightweight quality-of-life (QoL) mod for Terraria Mobile, powered by Bunny Loader.
 
-It improves mobile controls and gameplay experience while preserving vanilla mechanics and progression.
+It focuses on improving mobile controls and gameplay experience while preserving vanilla mechanics and progression.
 
-### Features
+The mod uses Terraria's original Binoculars sprite as its icon.
 
-| Feature | Description |
-| --- | --- |
-| Minecart Misclick Prevention | Prevents accidental minecart mounting and dismounting while preserving manual mounting. |
-| Better Quick Buff | Only uses favorited buff items, including those in the Void Bag. The button becomes unavailable when no eligible items remain. |
-| Better Zoom | Expands the world zoom range to a minimum of 0.42x without affecting UI scale. |
+Features
+
+Minecart Misclick Prevention
+
+Prevents accidental minecart activation when tapping nearby minecart tracks while preserving the original mount button functionality.
+
+Better Quick Buff
+
+- Only consumes favorited buff potions.
+- Supports favorited potions stored in the Void Bag.
+- The Quick Buff button becomes unavailable when no eligible potions remain.
+
+Better Zoom
+
+- Extends the world zoom range to 0.5×–2.5×.
+- Does not affect UI scaling.
+- Preserves the preferred zoom level across world transitions and game restarts.
 
 All features can be enabled or disabled independently.
 
-### Installation
+Installation
 
-1. Install [Bunny Loader](https://github.com/JonataOliveiraa/Bunny-Loader).
-2. Download the `.bl` file from [Releases](https://github.com/lei1737524550/Better-Mobile-Experience/releases/latest).
+1. Install "Bunny Loader" (https://github.com/JonataOliveiraa/Bunny-Loader).
+2. Download the ".bl" file from "Releases" (https://github.com/lei1737524550/Better-Mobile-Experience/releases/latest).
 3. Import the mod into Bunny Loader.
 4. Enable the mod and launch Terraria.
 
-### Compatibility
+Compatibility
 
 - Platform: Android
 - Terraria Mobile: 1.4.5.8.6
 - Bunny Loader: 0.5.15
 
-Other versions have not been tested.
+Compatibility with other versions has not been verified.
 
-### Design Philosophy
+Design Philosophy
 
 The goal is not to make Terraria easier, but to reduce unnecessary friction and allow players to spend more time enjoying the game itself.
 
 - Preserve vanilla gameplay and progression.
 - Reuse existing game mechanics.
-- Minimize performance overhead.
+- Minimize performance overhead and file size.
 - Avoid unnecessary complexity.
 
-**Improve the experience. Preserve the game.**
+Improve the experience. Preserve the game.
 
-### Feedback
+Roadmap
 
-Bug reports and suggestions are welcome through [GitHub Issues](https://github.com/lei1737524550/Better-Mobile-Experience/issues).
+Remove Safe Area
 
----
+Asymmetric safe area margins in Terraria Mobile can cause UI elements to shift horizontally when the device is rotated 180 degrees.
 
-## 简体中文
+This issue appears to have been resolved in Terraria 1.4.6 but remains present in 1.4.5.8.6.
 
-### 模组简介
+The following video demonstrates the issue that this mod aims to address in a future release:
 
-更好的移动端体验（Better Mobile Experience）是一个基于 Bunny Loader 的泰拉瑞亚移动端轻量级原版体验优化模组（QoL）。
+"Watch the Safe Area Issue Demonstration" (./With_Safe_Area.mp4)
 
-专注于改善移动端操作体验，不引入额外物品，不改变原版核心玩法及成长过程。
+I previously implemented a solution through binary patching, which replaces the safe area with the full screen area. However, implementing the same feature through Bunny Loader's C# API has proven more difficult.
 
-### 功能介绍
+A request has already been submitted to the Bunny Loader development team to expose the following method:
 
-| 功能 | 说明 |
-| --- | --- |
-| 矿车防误触 | 防止点击铁轨时意外上车或下车，保留原版主动乘坐功能。 |
-| 更好的快速喝药 | 仅快捷使用已收藏的增益物品，兼容虚空袋。无可用收藏药水时，按钮恢复原版不可用状态。 |
-| 更好的缩放 | 扩大世界缩放范围，最小缩放为 0.42 倍，不影响 UI 缩放。 |
+"DeviceVPPICalculator.GetSafeArea()"
 
-所有功能均支持独立开关。
+The feature is currently pending API support and further development.
 
-### 安装方法
+Feedback
 
-1. 安装 [Bunny Loader](https://github.com/JonataOliveiraa/Bunny-Loader)。
-2. 前往 [Releases](https://github.com/lei1737524550/Better-Mobile-Experience/releases/latest) 下载 `.bl` 模组文件。
-3. 在 Bunny Loader 中导入模组。
-4. 启用模组并启动游戏。
+Bug reports and suggestions are welcome through "GitHub Issues" (https://github.com/lei1737524550/Better-Mobile-Experience/issues).
 
-### 兼容性
-
-- 运行平台：Android
-- 泰拉瑞亚移动端：1.4.5.8.6
-- Bunny Loader：0.5.15
-
-其他版本的兼容性暂未验证。
-
-### 设计理念
-
-我并不希望游戏因此变得简单，而是希望玩家能把更多时间花在游戏本身有趣的地方。
-
-- 保留原版玩法与成长过程。
-- 复用现有游戏机制。
-- 尽可能降低额外性能开销。
-- 如无必要，勿增实体。
-
-**改善体验，保留原版。**
-
-### 问题反馈
-
-欢迎通过 [GitHub Issues](https://github.com/lei1737524550/Better-Mobile-Experience/issues) 提交问题反馈及改进建议。
+If you enjoy this mod, consider giving the repository a star! ⭐
 
 ---
 
-## Author / 作者
+Author
 
-**Cain**
+Cain
 
 This is an independent community mod and is not affiliated with Re-Logic, 505 Games, or the Bunny Loader development team.
-
-本项目为独立社区模组，与 Re-Logic、505 Games 及 Bunny Loader 开发团队不存在官方隶属关系。
