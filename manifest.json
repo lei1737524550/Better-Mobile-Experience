@@ -1,0 +1,28 @@
+{
+  "uid": "56f99731-dd30-4eb6-b14c-fc9bc7d4a812",
+  "id": "cain_better_mobile_experience",
+  "name": "better mobile experience",
+  "version": "1.0.26",
+  "type": "mod",
+  "blVersion": 3,
+  "authors": [
+    {
+      "name": "Cain",
+      "role": "Developer",
+      "link": "https://github.com/lei1737524550"
+    }
+  ],
+  "summary": "Six optional quality-of-life improvements for Terraria Mobile.",
+  "localizedNames": {
+    "zh-Hans": "更好的移动端体验"
+  },
+  "localizedSummaries": {
+    "zh-Hans": "六项可独立配置的 Terraria 移动端体验优化。"
+  },
+  "links": [
+    {
+      "title": "GitHub",
+      "url": "https://github.com/lei1737524550/Better-Mobile-Experience"
+    }
+  ]
+}
