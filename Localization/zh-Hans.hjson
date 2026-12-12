@@ -1,0 +1,35 @@
+{
+  "Mods": {
+    "cain_better_mobile_experience": {
+      "Configs": {
+        "MobileConfig": {
+          "DisplayName": "更好的移动端体验",
+          "MinecartProtection": {
+            "Label": "禁止点击矿车轨道上车",
+            "Tooltip": "防止误触铁轨时上车或下车，保留主动乘坐操作。"
+          },
+          "BetterQuickBuff": {
+            "Label": "快捷增益优化",
+            "Tooltip": "快捷增益仅使用已收藏的物品，兼容已开启的虚空袋。"
+          },
+          "BetterZoom": {
+            "Label": "缩放增强",
+            "Tooltip": "扩大世界缩放范围至 0.5×～2.5×，并记忆上次缩放倍率。"
+          },
+          "AttackDeadZoneProbe": {
+            "Label": "清除近身攻击死区（实验）",
+            "Tooltip": "降低攻击摇杆触发阈值，仅在原版瞄准并使用流程中生效；保留零输入保护，不修改通用摇杆死区。"
+          },
+          "MagicMissileContinuousCasting": {
+            "Label": "魔法导弹类武器连续施法",
+            "Tooltip": "魔法飞弹、烈焰火鞭和彩虹魔杖跳过持续引导，按住攻击键连续施法。"
+          },
+          "AnglerQuestReset": {
+            "Label": "渔夫任务刷新（等价改名）",
+            "Tooltip": "领取奖励后再次提交当天任务。支持单人及实验性多人模式；普通成员在提交前自行开启，无需房主授权。不能清除房主已记录的当日完成状态。"
+          }
+        }
+      }
+    }
+  }
+}

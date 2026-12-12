@@ -1,0 +1,35 @@
+{
+  "Mods": {
+    "cain_better_mobile_experience": {
+      "Configs": {
+        "MobileConfig": {
+          "DisplayName": "Better Mobile Experience",
+          "MinecartProtection": {
+            "Label": "Prevent Minecart Track Interaction",
+            "Tooltip": "Prevent accidental mounting or dismounting through track interaction; dedicated mount controls remain available."
+          },
+          "BetterQuickBuff": {
+            "Label": "Better Quick Buff",
+            "Tooltip": "Quick Buff uses favorited items only, including the enabled Void Bag."
+          },
+          "BetterZoom": {
+            "Label": "Better Zoom",
+            "Tooltip": "Expand world zoom to 0.5x–2.5x and remember the last zoom level."
+          },
+          "AttackDeadZoneProbe": {
+            "Label": "Remove Close-Range Attack Dead Zone (Experimental)",
+            "Tooltip": "Lower the fire-axis threshold only during vanilla Aim and Use processing. Keep zero-input protection and the general stick dead zone."
+          },
+          "MagicMissileContinuousCasting": {
+            "Label": "Magic Missile Continuous Casting",
+            "Tooltip": "Skip manual guidance for Magic Missile, Flamelash and Rainbow Rod; hold attack to cast repeatedly."
+          },
+          "AnglerQuestReset": {
+            "Label": "Angler Quest Reset (Rename Equivalent)",
+            "Tooltip": "Repeat the current day’s quest after claiming a reward. Single-player and experimental multiplayer: no host handshake; guests enable this locally before completing the quest. Existing host completion records cannot be cleared."
+          }
+        }
+      }
+    }
+  }
+}
